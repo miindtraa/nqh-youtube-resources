@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Chakra–Nervous System Map | NQH™ by Miindtraa</title>
+<meta name="description" content="Every chakra has an anatomical counterpart in your nervous system. See all seven mapped to their nerve plexus, the emotional pattern each governs, and the science behind it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0b0a0f;
+    --ink-2:#13111b;
+    --ink-3:#1b1827;
+    --gold:#d8a94a;
+    --gold-bright:#f0c66b;
+    --gold-deep:#a87b2c;
+    --cream:#f4ecdc;
+    --muted:#b8ad9a;
+    --rose:#e8447f;
+    --rose-soft:#f6a8c6;
+    --line:rgba(216,169,74,.22);
+    --line-soft:rgba(216,169,74,.12);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--ink);
+    color:var(--cream);
+    font-family:'Outfit',sans-serif;
+    font-weight:300;
+    line-height:1.6;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:
+      radial-gradient(800px 500px at 80% -5%, rgba(216,169,74,.10), transparent 60%),
+      radial-gradient(700px 600px at 0% 30%, rgba(232,68,127,.06), transparent 55%),
+      radial-gradient(900px 700px at 50% 110%, rgba(216,169,74,.07), transparent 60%);
+  }
+  .grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.035;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");}
+  .wrap{position:relative;z-index:2;max-width:1080px;margin:0 auto;padding:0 24px}
+
+  /* ---------- HERO ---------- */
+  header.hero{padding:64px 0 30px;text-align:center}
+  .logo{height:64px;width:auto;margin:0 auto 30px;display:block;opacity:0;animation:rise .9s .1s forwards}
+  .eyebrow{font-family:'Outfit';font-weight:500;letter-spacing:.34em;text-transform:uppercase;
+    font-size:11px;color:var(--gold);margin-bottom:22px;opacity:0;animation:rise .9s .25s forwards}
+  h1{font-family:'Cormorant Garamond';font-weight:600;font-size:clamp(34px,6vw,62px);
+    line-height:1.04;color:var(--cream);letter-spacing:.5px;opacity:0;animation:rise .9s .4s forwards}
+  h1 .glow{color:var(--gold-bright);font-style:italic}
+  .sub{max-width:620px;margin:24px auto 0;color:var(--muted);font-size:clamp(15px,2vw,18px);
+    font-weight:300;opacity:0;animation:rise .9s .55s forwards}
+  .credit{margin-top:36px;display:flex;align-items:center;justify-content:center;gap:24px;flex-wrap:wrap;
+    opacity:0;animation:rise .9s .7s forwards}
+  .credit .f{display:flex;align-items:center;gap:13px}
+  .credit img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:center top;
+    border:1.5px solid var(--gold);box-shadow:0 0 0 4px rgba(216,169,74,.08)}
+  .credit .who{text-align:left}
+  .credit .who b{font-family:'Cormorant Garamond';font-weight:600;font-size:17px;color:var(--cream);display:block;letter-spacing:.3px}
+  .credit .who span{font-size:11px;color:var(--muted);letter-spacing:.03em}
+  .credit .amp{color:var(--gold);font-family:'Cormorant Garamond';font-style:italic;font-size:20px}
+
+  .divider{display:flex;align-items:center;justify-content:center;gap:14px;margin:46px 0 8px;opacity:.8}
+  .divider .l{height:1px;width:70px;background:linear-gradient(90deg,transparent,var(--gold))}
+  .divider .l.r{background:linear-gradient(90deg,var(--gold),transparent)}
+  .divider .dot{width:6px;height:6px;border-radius:50%;background:var(--rose);box-shadow:0 0 10px var(--rose)}
+
+  /* ---------- INTRO CARD ---------- */
+  .intro{background:linear-gradient(180deg,var(--ink-2),var(--ink));border:1px solid var(--line);
+    border-radius:18px;padding:34px 34px;margin:30px 0 10px;position:relative;overflow:hidden}
+  .intro::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;
+    background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+  .intro p{color:var(--cream);font-size:16.5px;font-weight:300}
+  .intro p+p{margin-top:14px;color:var(--muted)}
+  .intro .pull{font-family:'Cormorant Garamond';font-style:italic;font-size:21px;color:var(--gold-bright);
+    font-weight:500;line-height:1.3}
+
+  /* ---------- SECTION TITLES ---------- */
+  .sec-head{text-align:center;margin:64px 0 8px}
+  .sec-head .k{font-family:'Outfit';font-weight:500;letter-spacing:.3em;text-transform:uppercase;
+    font-size:11px;color:var(--gold)}
+  .sec-head h2{font-family:'Cormorant Garamond';font-weight:600;font-size:clamp(28px,4.5vw,42px);
+    color:var(--cream);margin-top:8px;line-height:1.1}
+  .sec-head p{color:var(--muted);max-width:560px;margin:14px auto 0;font-size:15px}
+
+  /* ---------- CHAKRA MAP ---------- */
+  .map{margin-top:34px;display:flex;flex-direction:column;gap:14px}
+  .node{background:var(--ink-2);border:1px solid var(--line-soft);border-radius:16px;
+    overflow:hidden;transition:border-color .3s ease, transform .3s ease}
+  .node:hover{border-color:var(--line)}
+  .node.open{border-color:var(--cgold,var(--gold))}
+  .node-head{display:flex;align-items:center;gap:18px;padding:20px 22px;cursor:pointer;position:relative}
+  .swatch{flex:none;width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+    font-family:'Cormorant Garamond';font-weight:700;font-size:22px;color:#fff;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+  .node-titles{flex:1;min-width:0}
+  .node-titles .sk{font-family:'Cormorant Garamond';font-style:italic;color:var(--muted);font-size:14px;letter-spacing:.3px}
+  .node-titles .nm{font-family:'Cormorant Garamond';font-weight:600;font-size:21px;color:var(--cream);line-height:1.15}
+  .node-titles .nm b{color:var(--cgold,var(--gold))}
+  .node-plexus{flex:none;text-align:right;font-size:12px;color:var(--gold);font-weight:500;
+    letter-spacing:.04em;max-width:150px}
+  .node-plexus span{display:block;color:var(--muted);font-weight:300;font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:3px}
+  .chev{flex:none;width:26px;height:26px;display:grid;place-items:center;color:var(--gold);
+    transition:transform .35s ease;font-size:13px}
+  .node.open .chev{transform:rotate(180deg)}
+  .node-body{max-height:0;overflow:hidden;transition:max-height .45s cubic-bezier(.4,0,.2,1)}
+  .node-body-inner{padding:4px 22px 24px;border-top:1px solid var(--line-soft)}
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+  .pair .cell{background:var(--ink-3);border:1px solid var(--line-soft);border-radius:12px;padding:16px 16px}
+  .pair .cell h4{font-family:'Outfit';font-weight:600;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;
+    margin-bottom:9px;display:flex;align-items:center;gap:7px}
+  .pair .cell.anc h4{color:var(--rose-soft)}
+  .pair .cell.sci h4{color:var(--gold-bright)}
+  .pair .cell h4::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+  .pair .cell p{font-size:14px;color:var(--cream);font-weight:300}
+  .overlap{margin-top:16px;background:linear-gradient(120deg,rgba(216,169,74,.10),rgba(232,68,127,.07));
+    border:1px solid var(--line);border-radius:12px;padding:15px 17px}
+  .overlap h4{font-family:'Outfit';font-weight:600;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--gold);margin-bottom:7px}
+  .overlap p{font-size:14px;color:var(--cream);font-weight:300}
+  .overlap p .em{color:var(--gold-bright);font-style:italic;font-family:'Cormorant Garamond';font-size:16px}
+  .signs{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .signs span{font-size:12px;background:rgba(255,255,255,.04);border:1px solid var(--line-soft);
+    color:var(--muted);padding:5px 11px;border-radius:20px;letter-spacing:.02em}
+
+  .tap-hint{text-align:center;font-size:12.5px;color:var(--muted);margin-top:18px;letter-spacing:.04em}
+  .tap-hint b{color:var(--gold)}
+
+  /* ---------- BREATH STACK ---------- */
+  .breath{margin-top:30px;background:linear-gradient(180deg,var(--ink-2),var(--ink-3));
+    border:1px solid var(--line);border-radius:20px;padding:34px 28px;text-align:center;position:relative;overflow:hidden}
+  .breath::after{content:"";position:absolute;bottom:-40%;left:50%;transform:translateX(-50%);
+    width:480px;height:480px;border-radius:50%;
+    background:radial-gradient(circle,rgba(232,68,127,.12),transparent 65%);pointer-events:none}
+  .orb{width:160px;height:160px;margin:8px auto 22px;border-radius:50%;position:relative;display:grid;place-items:center}
+  .orb .ring{position:absolute;inset:0;border-radius:50%;
+    background:radial-gradient(circle at 50% 45%, var(--rose-soft), var(--rose) 55%, var(--gold-deep) 120%);
+    box-shadow:0 0 60px rgba(232,68,127,.35), inset 0 0 40px rgba(255,255,255,.18)}
+  .orb.run .ring{animation:breathe 16s linear infinite}
+  .orb .label{position:relative;z-index:2;font-family:'Cormorant Garamond';font-weight:600;font-size:20px;
+    color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+  .orb .count{position:relative;z-index:2;font-size:12px;color:rgba(255,255,255,.85);margin-top:2px;letter-spacing:.1em}
+  /* 4 in / 4 hold / 8 out across 16s = 25% / 25% / 50% */
+  @keyframes breathe{
+    0%{transform:scale(.7)}
+    25%{transform:scale(1)}
+    50%{transform:scale(1)}
+    100%{transform:scale(.7)}
+  }
+  .sound-toggle{position:absolute;top:18px;right:18px;z-index:3;display:inline-flex;align-items:center;gap:7px;
+    background:rgba(255,255,255,.05);border:1px solid var(--line-soft);color:var(--muted);
+    border-radius:30px;padding:7px 14px;font-family:'Outfit';font-size:11.5px;font-weight:500;letter-spacing:.04em;
+    cursor:pointer;transition:border-color .25s ease, color .25s ease}
+  .sound-toggle:hover{border-color:var(--gold);color:var(--gold-bright)}
+  .sound-toggle svg{width:16px;height:16px;fill:currentColor}
+  .sound-toggle.off #wave1,.sound-toggle.off #wave2{display:none}
+  .breath h3{font-family:'Cormorant Garamond';font-weight:600;font-size:28px;color:var(--cream);position:relative}
+  .breath .stage{color:var(--muted);font-size:14.5px;margin-top:6px;min-height:22px;position:relative}
+  .breath-btn{margin-top:22px;position:relative}
+  .btn{font-family:'Outfit';font-weight:600;letter-spacing:.04em;border:none;cursor:pointer;
+    border-radius:40px;padding:15px 34px;font-size:14.5px;transition:transform .25s ease, box-shadow .25s ease;display:inline-block;text-decoration:none}
+  .btn-gold{background:linear-gradient(135deg,var(--gold-bright),var(--gold-deep));color:#231a07;
+    box-shadow:0 10px 30px rgba(216,169,74,.28)}
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 38px rgba(216,169,74,.4)}
+  .steps3{display:flex;justify-content:center;gap:10px;margin-top:22px;flex-wrap:wrap;position:relative}
+  .steps3 .st{font-size:12px;color:var(--muted);background:rgba(255,255,255,.04);
+    border:1px solid var(--line-soft);border-radius:10px;padding:9px 13px;max-width:180px}
+  .steps3 .st b{color:var(--gold);display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:3px}
+
+  /* ---------- CTA ---------- */
+  .cta-grid{margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .cta-card{position:relative;border-radius:18px;padding:28px 26px;overflow:hidden;
+    border:1px solid var(--line);background:var(--ink-2);display:flex;flex-direction:column}
+  .cta-card.feature{background:linear-gradient(160deg,rgba(216,169,74,.14),var(--ink-2) 70%)}
+  .cta-card .tag{font-family:'Outfit';font-weight:500;letter-spacing:.22em;text-transform:uppercase;
+    font-size:10.5px;color:var(--gold)}
+  .cta-card h3{font-family:'Cormorant Garamond';font-weight:600;font-size:25px;color:var(--cream);margin-top:10px;line-height:1.12}
+  .cta-card p{color:var(--muted);font-size:14px;margin-top:10px;flex:1}
+  .cta-card .price{font-family:'Cormorant Garamond';color:var(--gold-bright);font-size:18px;margin-top:14px;font-weight:600}
+  .cta-card .price s{color:var(--muted);font-weight:400;font-size:14px;margin-right:8px}
+  .cta-card .btn{margin-top:18px;text-align:center;width:100%}
+  .btn-outline{background:transparent;border:1.5px solid var(--gold);color:var(--gold-bright)}
+  .btn-outline:hover{background:rgba(216,169,74,.1);transform:translateY(-2px)}
+
+  /* ---------- SOCIAL ---------- */
+  .social{margin:54px 0 10px;text-align:center}
+  .social .row{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}
+  .social a{display:inline-flex;align-items:center;gap:9px;text-decoration:none;color:var(--cream);
+    background:var(--ink-2);border:1px solid var(--line-soft);border-radius:40px;padding:11px 20px;font-size:13.5px;
+    transition:border-color .25s ease, transform .25s ease}
+  .social a:hover{border-color:var(--gold);transform:translateY(-2px)}
+  .social a svg{width:17px;height:17px;fill:var(--gold)}
+  .social a b{font-weight:500}
+  .social a span{color:var(--muted);font-size:12px}
+
+  /* ---------- PROOF + FOOTER ---------- */
+  .proof{margin-top:40px;border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);
+    padding:24px 0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;text-align:center}
+  .proof .it{font-size:13px;color:var(--muted)}
+  .proof .it b{color:var(--gold);font-family:'Cormorant Garamond';font-size:17px;font-weight:600;margin-right:5px}
+  footer{text-align:center;padding:44px 0 70px;color:var(--muted);font-size:12.5px}
+  footer .fl{height:40px;opacity:.85;margin-bottom:18px}
+  footer .dis{max-width:600px;margin:16px auto 0;font-size:11.5px;color:#6f6857;line-height:1.6}
+  footer a{color:var(--gold)}
+
+  @keyframes rise{to{opacity:1;transform:none}}
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease, transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media(max-width:680px){
+    .node-plexus{display:none}
+    .pair{grid-template-columns:1fr}
+    .cta-grid{grid-template-columns:1fr}
+    .credit .who b{font-size:16px}
+    .intro{padding:26px 22px}
+    header.hero{padding:44px 0 20px}
+  }
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<div class="wrap">
+
+  <!-- HERO -->
+  <header class="hero">
+    <img src="nqh-logo-dark.png" alt="NQH — Neurochakra Quantum Healing" class="logo">
+    <div class="eyebrow">The Free Resource You Asked For</div>
+    <h1>The Chakra &amp;<br><span class="glow">Nervous System</span> Map</h1>
+    <p class="sub">Seven chakras. Seven nerve clusters. One body. Here is where the ancient map and modern neuroscience point to the exact same place.</p>
+    <div class="credit">
+      <div class="f">
+        <img src="amaey.jpeg" alt="Dr. Amaey Parekh">
+        <div class="who"><b>Dr. Amaey Parekh</b><span>Counselling Psychologist · MDS</span></div>
+      </div>
+      <span class="amp">&amp;</span>
+      <div class="f">
+        <img src="pankaj.jpeg" alt="Pankaj Nikam">
+        <div class="who"><b>Pankaj Nikam</b><span>Counselling Psychologist · M.A.</span></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="divider"><span class="l"></span><span class="dot"></span><span class="l r"></span></div>
+
+  <!-- INTRO -->
+  <section class="intro reveal">
+    <p class="pull">For the longest time, people felt there were two different worlds. Science, or energy. You believed in one or the other.</p>
+    <p>Then we studied both honestly, and the wall between them stopped holding. Every chakra in the ancient Vedic system has a direct anatomical counterpart in your nervous system. Not as a metaphor. As physiology you can locate in your own body.</p>
+    <p>This map is one page made interactive. Open each chakra to see the nerve plexus it sits on, the emotional pattern it governs, and the signs it shows when it is dysregulated. At the end, a 60-second FFT™ breath you can do right now.</p>
+  </section>
+
+  <!-- MAP -->
+  <div class="sec-head reveal">
+    <div class="k">The Seven Overlaps</div>
+    <h2>Where the two systems meet</h2>
+    <p>Tap any chakra to open its nervous-system counterpart.</p>
+  </div>
+
+  <div class="map" id="map"></div>
+  <p class="tap-hint reveal">Each pairing is what NQH™ calls a <b>neurochakra overlap</b>. Work the energy and regulate the nerve at the same time, and the shift happens far faster than either alone.</p>
+
+  <!-- BREATH STACK -->
+  <div class="sec-head reveal">
+    <div class="k">Do It With Me · FFT™</div>
+    <h2>The 4-4-8 Breath Stack</h2>
+    <p>Flow Frequency Tuning, the NQH™ breath. Inhale 4, hold 4, exhale 8, run across the three plexus pairs. Sit back straight. Soften your jaw. Press start.</p>
+  </div>
+
+  <section class="breath reveal">
+    <button class="sound-toggle" id="soundToggle" aria-label="Toggle sound">
+      <svg id="soundIcon" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3z"/><path id="wave1" d="M16 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path id="wave2" d="M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span id="soundLabel">Sound on</span>
+    </button>
+    <div class="orb" id="orb">
+      <div class="ring"></div>
+      <div style="position:relative;z-index:2">
+        <div class="label" id="orbLabel">Ready</div>
+        <div class="count" id="orbCount"></div>
+      </div>
+    </div>
+    <h3 id="breathTitle">Three rounds. One nervous system reset.</h3>
+    <div class="stage" id="breathStage">Round one grounds the root. Round two settles the solar plexus. Round three opens the heart and throat.</div>
+    <div class="breath-btn"><button class="btn btn-gold" id="breathBtn">Start the practice</button></div>
+    <div class="steps3">
+      <div class="st"><b>Round 1 · Root</b>In 4 into the pelvis. Hold 4. Out 8, slow. The body hears: you are safe.</div>
+      <div class="st"><b>Round 2 · Solar Plexus</b>In 4 to the upper belly. Hold 4. Out 8 on a soft hum to vibrate the celiac plexus.</div>
+      <div class="st"><b>Round 3 · Heart &amp; Throat</b>In 4 into the chest. Hold 4. Out 8 through the mouth. Shoulders and jaw drop.</div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="sec-head reveal">
+    <div class="k">Where To Go Next</div>
+    <h2>Keep working with both systems</h2>
+    <p>You felt the overlap. Now choose how deep you want to take it.</p>
+  </div>
+
+  <div class="cta-grid">
+    <div class="cta-card reveal">
+      <div class="tag">For Seekers · Live Weekly</div>
+      <h3>Morning Healing Tribe</h3>
+      <p>A live Wednesday morning session with Dr. Amaey, 7:30 AM IST. A calm weekly reset for your nervous system and energy, 52 sessions across the year. This is where you build the daily felt experience of the work.</p>
+      <div class="price"><s>—</s>₹996 / year</div>
+      <a class="btn btn-gold" href="https://exly.live/cle11P" target="_blank" rel="noopener">Join the Tribe</a>
+    </div>
+
+    <div class="cta-card feature reveal">
+      <div class="tag">For Practitioners · Certification</div>
+      <h3>NQH™ Healer Accelerator</h3>
+      <p>For therapists, coaches and healers who want to practise this integratively and build a paid practice around it. 120 days, full L1 certification included, IPHM (UK) accredited. Watch the walkthrough and see if it fits.</p>
+      <div class="price">From ₹60,000 · L1 included</div>
+      <a class="btn btn-outline" href="https://nqhhealeracceleratorpage.miindtraa.com/vsl1" target="_blank" rel="noopener">Watch the walkthrough</a>
+    </div>
+  </div>
+
+  <!-- SOCIAL -->
+  <section class="social reveal">
+    <div class="sec-head" style="margin-top:0">
+      <div class="k">Stay Close</div>
+      <h2>Follow the work</h2>
+    </div>
+    <div class="row">
+      <a href="https://www.youtube.com/@miindtraa" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6z"/></svg>
+        <b>YouTube</b><span>@miindtraa</span>
+      </a>
+      <a href="https://www.instagram.com/miindtraa" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 1.8.25 2.2.42.6.22 1 .48 1.4.9.43.4.7.82.92 1.4.17.4.36 1 .42 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.06 1.2-.25 1.8-.42 2.2a3.8 3.8 0 0 1-.92 1.4 3.8 3.8 0 0 1-1.4.92c-.4.17-1 .36-2.2.42-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.06-1.8-.25-2.2-.42a3.8 3.8 0 0 1-1.4-.92 3.8 3.8 0 0 1-.92-1.4c-.17-.4-.36-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.06-1.2.25-1.8.42-2.2.22-.6.48-1 .92-1.4.4-.43.82-.7 1.4-.92.4-.17 1-.36 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 3.05A6.75 6.75 0 1 0 18.75 12 6.75 6.75 0 0 0 12 5.25zm0 11.13A4.38 4.38 0 1 1 16.38 12 4.38 4.38 0 0 1 12 16.38zm6.97-11.4a1.58 1.58 0 1 0 1.57 1.57 1.58 1.58 0 0 0-1.57-1.57z"/></svg>
+        <b>Instagram</b><span>@miindtraa</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- PROOF -->
+  <div class="proof reveal">
+    <div class="it"><b>5,000+</b>client sessions</div>
+    <div class="it"><b>200+</b>certified practitioners</div>
+    <div class="it"><b>IPHM</b>UK accredited</div>
+    <div class="it"><b>4</b>countries</div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <img src="nqh-logo-dark.png" alt="NQH" class="fl">
+    <div>Neurochakra Quantum Healing™ · Miindtraa School of Healing &amp; Training, Mumbai</div>
+    <div class="dis">This map is for education and self-understanding. NQH is an integrative wellbeing practice and is not a substitute for medical or psychological diagnosis or treatment. If you are managing a health condition, work alongside your qualified clinician.</div>
+  </footer>
+
+</div>
+
+<script>
+const chakras = [
+  {
+    color:"#c0392b", sk:"Muladhara · Root", name:"Root Chakra", plexus:"Sacral Nerve Plexus",
+    anc:"Seat of survival, safety and groundedness. When blocked, a constant low hum of anxiety that does not settle even when everything is fine.",
+    sci:"The sacral plexus sits at the base of the spine, the gateway for the dorsal vagal pathway that runs the freeze response. Dysregulated here, the body holds a background state of threat.",
+    overlap:"Regulate the dorsal vagal nerve somatically while you work the root energetically. The body stops bracing.",
+    signs:["Free-floating anxiety","Cannot settle","Feeling unsafe for no reason","Restlessness"]
+  },
+  {
+    color:"#e67e22", sk:"Svadhisthana · Sacral", name:"Sacral Chakra", plexus:"Hypogastric Plexus",
+    anc:"Creativity, pleasure, intimacy and emotional flow. When blocked, you feel emotionally flat and your creative spark goes quiet.",
+    sci:"The hypogastric plexus governs the lower gut and the enteric nervous system, the so-called second brain. Out of balance, people lose access to spontaneous emotion.",
+    overlap:"Same location, same symptoms, same underlying issue, described in two languages a few thousand years apart.",
+    signs:["Emotional flatness","Lost creativity","Inner frozenness","Cut off from feeling"]
+  },
+  {
+    color:"#f1c40f", sk:"Manipura · Solar Plexus", name:"Solar Plexus Chakra", plexus:"Celiac Plexus",
+    anc:"Personal power, identity and self-worth. When blocked, low confidence and difficulty deciding. You feel small where you should feel capable.",
+    sci:"The celiac plexus is the largest autonomic plexus in the body. It governs the sympathetic fight-or-flight response. The drop in your gut before you speak in a meeting is this plexus running a threat assessment in real time.",
+    overlap:"Notice yours right now, just below the rib cage. Tight or relaxed? That reading is the overlap in action.",
+    signs:["Low confidence","Decision paralysis","Gut tightening under stress","Feeling small"]
+  },
+  {
+    color:"#27ae60", sk:"Anahata · Heart", name:"Heart Chakra", plexus:"Cardiac Plexus · HRV",
+    anc:"Love, connection, grief and compassion. The seat of your relationship with others and with yourself.",
+    sci:"The cardiac plexus and heart rate variability have decades of research behind them. When the heart's rhythm is smooth, it signals the brain to reduce fear and think clearly. Heart-centred consciousness is measurable as HRV coherence.",
+    overlap:"Coherence breathing here is not just felt, it can be measured. Ancient language, modern instrument, same event.",
+    signs:["Difficulty connecting","Unprocessed grief","Guarded heart","Low coherence"]
+  },
+  {
+    color:"#2980b9", sk:"Vishuddha · Throat", name:"Throat Chakra", plexus:"Pharyngeal Plexus · Vagus",
+    anc:"Expression, truth and voice. When blocked, you cannot find your voice or say what is true for you.",
+    sci:"The throat maps to the pharyngeal plexus and the vagal branches that control the vocal cords. When someone cannot find their voice, throat and vagus are dysregulated together. Voice work is nervous system work.",
+    overlap:"This is one of three that form a single integrated upper system with the third eye and crown.",
+    signs:["Cannot speak up","Throat tightness","Swallowed truth","Voice feels stuck"]
+  },
+  {
+    color:"#5b3a8e", sk:"Ajna · Third Eye", name:"Third Eye Chakra", plexus:"Carotid Plexus · Prediction",
+    anc:"Intuition, insight and inner seeing. The capacity to sense what is true before you can explain it.",
+    sci:"The third eye maps to the carotid plexus and the brain's predictive processing system. Intuition is the brain recognising patterns your conscious mind cannot yet put into words.",
+    overlap:"Not magic. Pattern recognition running below language. The ancients felt it directly and named it.",
+    signs:["Second-guessing intuition","Mental fog","Overthinking","Disconnected from inner knowing"]
+  },
+  {
+    color:"#8e44ad", sk:"Sahasrara · Crown", name:"Crown Chakra", plexus:"Default Mode Network",
+    anc:"Cosmic consciousness, integration, the sense of being part of something larger than the self.",
+    sci:"The crown maps to the default mode network running at full, beautiful integration. Our ancestors reached this understanding through direct experience, long before brain imaging could describe it.",
+    overlap:"When every chakra is read as a nerve cluster, you stop choosing between science and spirituality. You use both.",
+    signs:["Disconnection","Loss of meaning","Feeling separate","Spiritual flatness"]
+  }
+];
+
+const map = document.getElementById('map');
+chakras.forEach((c,i)=>{
+  const node = document.createElement('div');
+  node.className='node';
+  node.style.setProperty('--cgold', c.color);
+  node.innerHTML = `
+    <div class="node-head">
+      <div class="swatch" style="background:linear-gradient(145deg, ${c.color}, ${shade(c.color,-28)})">${i+1}</div>
+      <div class="node-titles">
+        <div class="sk">${c.sk}</div>
+        <div class="nm">${c.name}</div>
+      </div>
+      <div class="node-plexus"><span>Maps to</span>${c.plexus}</div>
+      <div class="chev">▾</div>
+    </div>
+    <div class="node-body">
+      <div class="node-body-inner">
+        <div class="pair">
+          <div class="cell anc"><h4>Ancient Vedic</h4><p>${c.anc}</p></div>
+          <div class="cell sci"><h4>Modern Neuroscience</h4><p>${c.sci}</p></div>
+        </div>
+        <div class="overlap"><h4>The Neurochakra Overlap</h4><p>${c.overlap}</p></div>
+        <div class="signs">${c.signs.map(s=>`<span>${s}</span>`).join('')}</div>
+      </div>
+    </div>`;
+  const head = node.querySelector('.node-head');
+  const body = node.querySelector('.node-body');
+  head.addEventListener('click',()=>{
+    const isOpen = node.classList.contains('open');
+    document.querySelectorAll('.node.open').forEach(n=>{
+      n.classList.remove('open'); n.querySelector('.node-body').style.maxHeight=null;
+    });
+    if(!isOpen){ node.classList.add('open'); body.style.maxHeight = body.scrollHeight+'px'; }
+  });
+  map.appendChild(node);
+});
+
+function shade(hex,p){
+  const n=parseInt(hex.slice(1),16);let r=(n>>16)+p,g=((n>>8)&255)+p,b=(n&255)+p;
+  r=Math.max(0,Math.min(255,r));g=Math.max(0,Math.min(255,g));b=Math.max(0,Math.min(255,b));
+  return '#'+((r<<16)|(g<<8)|b).toString(16).padStart(6,'0');
+}
+
+// open the first one by default
+setTimeout(()=>{ const f=document.querySelector('.node'); if(f){f.querySelector('.node-head').click();} },700);
+
+// ---- Breath stack (FFT 4-4-8) ----
+const orb=document.getElementById('orb'), orbLabel=document.getElementById('orbLabel'),
+      orbCount=document.getElementById('orbCount'), stage=document.getElementById('breathStage'),
+      btn=document.getElementById('breathBtn'), bTitle=document.getElementById('breathTitle'),
+      sToggle=document.getElementById('soundToggle'), sLabel=document.getElementById('soundLabel');
+let running=false, timers=[];
+const seq=[
+  {t:"Round 1 · Root", msg:"Inhale all the way down into your pelvis. Hold. Exhale long and slow. You are safe, grounded, the threat is gone."},
+  {t:"Round 2 · Solar Plexus", msg:"Inhale into the upper belly, below the rib cage. Hold. Exhale on a soft hum, feel the celiac plexus vibrate with the sound."},
+  {t:"Round 3 · Heart & Throat", msg:"A full breath into the chest. Hold. Exhale through the mouth, slow. Let the shoulders drop and the jaw release."}
+];
+const IN=4, HOLD=4, OUT=8;
+
+// ---- Web Audio: ambient drone + soft phase tones ----
+let soundOn=true, actx=null, drone=null, droneGain=null;
+function ensureCtx(){
+  if(!actx){ actx=new (window.AudioContext||window.webkitAudioContext)(); }
+  if(actx.state==='suspended'){ actx.resume(); }
+}
+function startDrone(){
+  if(!soundOn) return;
+  ensureCtx();
+  drone = actx.createOscillator(); drone.type='sine'; drone.frequency.value=110; // low A, calm
+  const drone2 = actx.createOscillator(); drone2.type='sine'; drone2.frequency.value=165; // soft fifth
+  droneGain = actx.createGain(); droneGain.gain.value=0;
+  drone.connect(droneGain); drone2.connect(droneGain); droneGain.connect(actx.destination);
+  drone.start(); drone2.start();
+  droneGain.gain.linearRampToValueAtTime(.05, actx.currentTime+2);
+  drone._second=drone2;
+}
+function stopDrone(){
+  if(droneGain&&actx){
+    droneGain.gain.linearRampToValueAtTime(0, actx.currentTime+1.2);
+    const d=drone; setTimeout(()=>{ try{d.stop();d._second.stop();}catch(e){} }, 1400);
+    drone=null;
+  }
+}
+// soft bell on phase change; freq sets the mood per phase
+function tone(freq, dur){
+  if(!soundOn||!actx) return;
+  const o=actx.createOscillator(), g=actx.createGain();
+  o.type='sine'; o.frequency.value=freq;
+  o.connect(g); g.connect(actx.destination);
+  const t=actx.currentTime;
+  g.gain.setValueAtTime(0,t);
+  g.gain.linearRampToValueAtTime(.14, t+.06);
+  g.gain.exponentialRampToValueAtTime(.0008, t+dur);
+  o.start(t); o.stop(t+dur+.05);
+}
+// gentle rising sweep for inhale, falling for exhale
+function sweep(from,to,dur){
+  if(!soundOn||!actx) return;
+  const o=actx.createOscillator(), g=actx.createGain();
+  o.type='sine'; o.connect(g); g.connect(actx.destination);
+  const t=actx.currentTime;
+  o.frequency.setValueAtTime(from,t);
+  o.frequency.linearRampToValueAtTime(to, t+dur);
+  g.gain.setValueAtTime(0,t);
+  g.gain.linearRampToValueAtTime(.07, t+.3);
+  g.gain.setValueAtTime(.07, t+dur-.6);
+  g.gain.linearRampToValueAtTime(0, t+dur);
+  o.start(t); o.stop(t+dur+.05);
+}
+
+sToggle.addEventListener('click',()=>{
+  soundOn=!soundOn;
+  sToggle.classList.toggle('off',!soundOn);
+  sLabel.textContent = soundOn ? 'Sound on' : 'Sound off';
+  if(!soundOn){ stopDrone(); }
+  else if(running){ startDrone(); }
+});
+
+function clearAll(){ timers.forEach(t=>clearTimeout(t)); timers=[]; }
+function step(i){
+  if(i>=seq.length){ finish(); return; }
+  const s=seq[i];
+  bTitle.textContent=s.t;
+  stage.textContent=s.msg;
+  phase("Inhale", IN, ()=>{
+    phase("Hold", HOLD, ()=>{
+      phase("Exhale", OUT, ()=> step(i+1));
+    });
+  });
+}
+function phase(label, secs, done){
+  orbLabel.textContent=label; let n=secs; orbCount.textContent=n;
+  if(label==="Inhale") sweep(220,330,secs);
+  if(label==="Hold")   tone(392,.5);
+  if(label==="Exhale") sweep(330,196,secs);
+  const tick=setInterval(()=>{ n--; if(n>=0)orbCount.textContent=n; if(n<=0){clearInterval(tick);} },1000);
+  timers.push(setTimeout(done, secs*1000));
+}
+function finish(){
+  running=false; orb.classList.remove('run'); stopDrone();
+  orbLabel.textContent="Notice"; orbCount.textContent="";
+  bTitle.textContent="Notice how your body feels right now.";
+  stage.textContent="Three rounds of 4-4-8. Ancient and modern science, activating at the same time. That shift is what neurochakra work feels like.";
+  btn.textContent="Do it again";
+}
+btn.addEventListener('click',()=>{
+  if(running){
+    clearAll(); running=false; orb.classList.remove('run'); stopDrone();
+    btn.textContent="Start the practice"; orbLabel.textContent="Ready"; orbCount.textContent=""; return;
+  }
+  running=true; orb.classList.add('run'); btn.textContent="Stop";
+  startDrone();
+  step(0);
+});
+
+// reveal on scroll
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
