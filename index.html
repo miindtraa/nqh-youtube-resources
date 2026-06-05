@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NQH™ Free Resources | Miindtraa</title>
+<meta name="description" content="Free Neurochakra Quantum Healing resources from Dr. Amaey Parekh and Miindtraa. Maps, guides and practices that bridge ancient chakra wisdom and modern neuroscience.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0b0a0f;--ink-2:#13111b;--ink-3:#1b1827;
+    --gold:#d8a94a;--gold-bright:#f0c66b;--gold-deep:#a87b2c;
+    --cream:#f4ecdc;--muted:#b8ad9a;--rose:#e8447f;--rose-soft:#f6a8c6;
+    --line:rgba(216,169,74,.22);--line-soft:rgba(216,169,74,.12);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--ink);color:var(--cream);font-family:'Outfit',sans-serif;font-weight:300;
+    line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:
+      radial-gradient(820px 520px at 78% -8%, rgba(216,169,74,.11), transparent 60%),
+      radial-gradient(700px 600px at 5% 25%, rgba(232,68,127,.06), transparent 55%),
+      radial-gradient(900px 720px at 50% 115%, rgba(216,169,74,.07), transparent 60%);}
+  .grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.035;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");}
+  .wrap{position:relative;z-index:2;max-width:1080px;margin:0 auto;padding:0 24px}
+
+  header.hero{padding:70px 0 18px;text-align:center}
+  .logo{height:70px;width:auto;margin:0 auto 30px;display:block;opacity:0;animation:rise .9s .1s forwards}
+  .eyebrow{font-weight:500;letter-spacing:.34em;text-transform:uppercase;font-size:11px;color:var(--gold);
+    margin-bottom:20px;opacity:0;animation:rise .9s .25s forwards}
+  h1{font-family:'Cormorant Garamond';font-weight:600;font-size:clamp(36px,6.2vw,64px);line-height:1.04;
+    color:var(--cream);letter-spacing:.5px;opacity:0;animation:rise .9s .4s forwards}
+  h1 .glow{color:var(--gold-bright);font-style:italic}
+  .sub{max-width:600px;margin:24px auto 0;color:var(--muted);font-size:clamp(15px,2vw,18px);
+    opacity:0;animation:rise .9s .55s forwards}
+  .founders{margin-top:36px;display:flex;align-items:center;justify-content:center;gap:26px;flex-wrap:wrap;
+    opacity:0;animation:rise .9s .7s forwards}
+  .founders .f{display:flex;align-items:center;gap:13px}
+  .founders img{width:54px;height:54px;border-radius:50%;object-fit:cover;object-position:center top;
+    border:1.5px solid var(--gold);box-shadow:0 0 0 4px rgba(216,169,74,.08)}
+  .founders .who b{font-family:'Cormorant Garamond';font-weight:600;font-size:17px;color:var(--cream);display:block}
+  .founders .who span{font-size:11px;color:var(--muted);letter-spacing:.03em}
+  .founders .amp{color:var(--gold);font-family:'Cormorant Garamond';font-style:italic;font-size:20px}
+
+  .divider{display:flex;align-items:center;justify-content:center;gap:14px;margin:50px 0 8px;opacity:.85}
+  .divider .l{height:1px;width:80px;background:linear-gradient(90deg,transparent,var(--gold))}
+  .divider .l.r{background:linear-gradient(90deg,var(--gold),transparent)}
+  .divider .dot{width:6px;height:6px;border-radius:50%;background:var(--rose);box-shadow:0 0 10px var(--rose)}
+
+  .sec-head{text-align:center;margin:30px 0 6px}
+  .sec-head .k{font-weight:500;letter-spacing:.3em;text-transform:uppercase;font-size:11px;color:var(--gold)}
+  .sec-head h2{font-family:'Cormorant Garamond';font-weight:600;font-size:clamp(28px,4.5vw,42px);
+    color:var(--cream);margin-top:8px;line-height:1.1}
+  .sec-head p{color:var(--muted);max-width:540px;margin:14px auto 0;font-size:15px}
+
+  /* resource grid */
+  .res-grid{margin-top:36px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+  .res{position:relative;background:var(--ink-2);border:1px solid var(--line-soft);border-radius:18px;
+    padding:28px 26px;display:flex;flex-direction:column;text-decoration:none;color:inherit;overflow:hidden;
+    transition:border-color .3s ease, transform .3s ease}
+  .res::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;
+    background:linear-gradient(90deg,transparent,var(--accent,var(--gold)),transparent);opacity:.7}
+  .res:hover{border-color:var(--line);transform:translateY(-4px)}
+  .res.soon{cursor:default;opacity:.62}
+  .res.soon:hover{transform:none;border-color:var(--line-soft)}
+  .res .badge{align-self:flex-start;font-size:10px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;
+    padding:5px 11px;border-radius:30px;border:1px solid var(--accent,var(--gold));color:var(--accent,var(--gold-bright))}
+  .res .badge.soon-b{border-color:var(--muted);color:var(--muted)}
+  .res .ic{font-family:'Cormorant Garamond';font-weight:700;font-size:30px;margin:18px 0 4px;
+    color:var(--accent,var(--gold-bright));line-height:1}
+  .res h3{font-family:'Cormorant Garamond';font-weight:600;font-size:24px;color:var(--cream);line-height:1.12;margin-top:8px}
+  .res p{color:var(--muted);font-size:14px;margin-top:11px;flex:1}
+  .res .go{margin-top:20px;display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:13.5px;
+    color:var(--accent,var(--gold-bright));letter-spacing:.02em}
+  .res .go svg{width:15px;height:15px;fill:currentColor;transition:transform .25s ease}
+  .res:hover .go svg{transform:translateX(4px)}
+
+  /* paths */
+  .paths{margin-top:64px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .path{border-radius:18px;padding:26px;border:1px solid var(--line);overflow:hidden;position:relative;
+    display:flex;flex-direction:column}
+  .path.seek{background:linear-gradient(160deg,rgba(232,68,127,.10),var(--ink-2) 72%)}
+  .path.prac{background:linear-gradient(160deg,rgba(216,169,74,.13),var(--ink-2) 72%)}
+  .path .tag{font-weight:500;letter-spacing:.22em;text-transform:uppercase;font-size:10.5px;color:var(--gold)}
+  .path h3{font-family:'Cormorant Garamond';font-weight:600;font-size:25px;color:var(--cream);margin-top:9px;line-height:1.12}
+  .path p{color:var(--muted);font-size:14px;margin-top:10px;flex:1}
+  .path .price{font-family:'Cormorant Garamond';color:var(--gold-bright);font-size:18px;margin-top:14px;font-weight:600}
+  .path .price s{color:var(--muted);font-weight:400;font-size:14px;margin-right:7px}
+  .btn{font-family:'Outfit';font-weight:600;letter-spacing:.04em;border:none;cursor:pointer;border-radius:40px;
+    padding:14px 30px;font-size:14px;text-decoration:none;text-align:center;display:inline-block;margin-top:18px;
+    transition:transform .25s ease, box-shadow .25s ease}
+  .btn-gold{background:linear-gradient(135deg,var(--gold-bright),var(--gold-deep));color:#231a07;
+    box-shadow:0 10px 30px rgba(216,169,74,.26)}
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 38px rgba(216,169,74,.4)}
+  .btn-outline{background:transparent;border:1.5px solid var(--gold);color:var(--gold-bright)}
+  .btn-outline:hover{background:rgba(216,169,74,.1);transform:translateY(-2px)}
+
+  .social{margin:60px 0 10px;text-align:center}
+  .social .row{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}
+  .social a{display:inline-flex;align-items:center;gap:9px;text-decoration:none;color:var(--cream);
+    background:var(--ink-2);border:1px solid var(--line-soft);border-radius:40px;padding:11px 20px;font-size:13.5px;
+    transition:border-color .25s ease, transform .25s ease}
+  .social a:hover{border-color:var(--gold);transform:translateY(-2px)}
+  .social a svg{width:17px;height:17px;fill:var(--gold)}
+  .social a span{color:var(--muted);font-size:12px}
+
+  .proof{margin-top:46px;border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);
+    padding:24px 0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;text-align:center}
+  .proof .it{font-size:13px;color:var(--muted)}
+  .proof .it b{color:var(--gold);font-family:'Cormorant Garamond';font-size:17px;font-weight:600;margin-right:5px}
+
+  footer{text-align:center;padding:46px 0 70px;color:var(--muted);font-size:12.5px}
+  footer .fl{height:40px;opacity:.85;margin-bottom:18px}
+  footer .dis{max-width:600px;margin:16px auto 0;font-size:11.5px;color:#6f6857;line-height:1.6}
+
+  @keyframes rise{to{opacity:1;transform:none}}
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease, transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media(max-width:680px){
+    .paths{grid-template-columns:1fr}
+    header.hero{padding:48px 0 12px}
+    .founders{gap:18px}
+  }
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<div class="wrap">
+
+  <header class="hero">
+    <img src="nqh-logo-dark.png" alt="NQH — Neurochakra Quantum Healing" class="logo">
+    <div class="eyebrow">Free NQH™ Resources</div>
+    <h1>Where ancient healing<br>meets <span class="glow">modern science</span></h1>
+    <p class="sub">A growing collection of free maps, guides and practices from Miindtraa. Each one bridges the chakra system you know with the nervous system you live in.</p>
+    <div class="founders">
+      <div class="f">
+        <img src="amaey.jpeg" alt="Dr. Amaey Parekh">
+        <div class="who"><b>Dr. Amaey Parekh</b><span>Counselling Psychologist · MDS</span></div>
+      </div>
+      <span class="amp">&amp;</span>
+      <div class="f">
+        <img src="pankaj.jpeg" alt="Pankaj Nikam">
+        <div class="who"><b>Pankaj Nikam</b><span>Counselling Psychologist · M.A.</span></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="divider"><span class="l"></span><span class="dot"></span><span class="l r"></span></div>
+
+  <div class="sec-head reveal">
+    <div class="k">Open Now</div>
+    <h2>Your free resources</h2>
+    <p>Start with whatever speaks to where you are right now.</p>
+  </div>
+
+  <div class="res-grid" id="resGrid"></div>
+
+  <!-- PATHS -->
+  <div class="sec-head reveal" style="margin-top:68px">
+    <div class="k">Go Deeper</div>
+    <h2>Two ways forward</h2>
+    <p>When you are ready to work with both systems consistently.</p>
+  </div>
+
+  <div class="paths">
+    <div class="path seek reveal">
+      <div class="tag">For Seekers · Live Weekly</div>
+      <h3>Morning Healing Tribe</h3>
+      <p>A live Wednesday morning session with Dr. Amaey at 7:30 AM IST, 52 across the year. A steady weekly reset for your nervous system and energy, and the simplest place to make this a daily felt experience.</p>
+      <div class="price"><s>—</s>₹996 / year</div>
+      <a class="btn btn-gold" href="https://exly.live/cle11P" target="_blank" rel="noopener">Join the Tribe</a>
+    </div>
+    <div class="path prac reveal">
+      <div class="tag">For Practitioners · Certification</div>
+      <h3>NQH™ Healer Accelerator</h3>
+      <p>For therapists, coaches and healers who want to practise this integratively and build a paid practice around it. 120 days, full L1 certification included, IPHM (UK) accredited. Watch the walkthrough and see if it fits you.</p>
+      <div class="price">From ₹60,000 · L1 included</div>
+      <a class="btn btn-outline" href="https://nqhhealeracceleratorpage.miindtraa.com/vsl1" target="_blank" rel="noopener">Watch the walkthrough</a>
+    </div>
+  </div>
+
+  <!-- SOCIAL -->
+  <section class="social reveal">
+    <div class="sec-head" style="margin-top:0">
+      <div class="k">Stay Close</div>
+      <h2>Follow the work</h2>
+    </div>
+    <div class="row">
+      <a href="https://www.youtube.com/@miindtraa" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6z"/></svg>
+        <b>YouTube</b><span>@miindtraa</span>
+      </a>
+      <a href="https://www.instagram.com/miindtraa" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 1.8.25 2.2.42.6.22 1 .48 1.4.9.43.4.7.82.92 1.4.17.4.36 1 .42 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.06 1.2-.25 1.8-.42 2.2a3.8 3.8 0 0 1-.92 1.4 3.8 3.8 0 0 1-1.4.92c-.4.17-1 .36-2.2.42-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.06-1.8-.25-2.2-.42a3.8 3.8 0 0 1-1.4-.92 3.8 3.8 0 0 1-.92-1.4c-.17-.4-.36-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.06-1.2.25-1.8.42-2.2.22-.6.48-1 .92-1.4.4-.43.82-.7 1.4-.92.4-.17 1-.36 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 3.05A6.75 6.75 0 1 0 18.75 12 6.75 6.75 0 0 0 12 5.25zm0 11.13A4.38 4.38 0 1 1 16.38 12 4.38 4.38 0 0 1 12 16.38zm6.97-11.4a1.58 1.58 0 1 0 1.57 1.57 1.58 1.58 0 0 0-1.57-1.57z"/></svg>
+        <b>Instagram</b><span>@miindtraa</span>
+      </a>
+      <a href="https://www.instagram.com/dramaeyparekh" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 1.8.25 2.2.42.6.22 1 .48 1.4.9.43.4.7.82.92 1.4.17.4.36 1 .42 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.06 1.2-.25 1.8-.42 2.2a3.8 3.8 0 0 1-.92 1.4 3.8 3.8 0 0 1-1.4.92c-.4.17-1 .36-2.2.42-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.06-1.8-.25-2.2-.42a3.8 3.8 0 0 1-1.4-.92 3.8 3.8 0 0 1-.92-1.4c-.17-.4-.36-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.06-1.2.25-1.8.42-2.2.22-.6.48-1 .92-1.4.4-.43.82-.7 1.4-.92.4-.17 1-.36 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 3.05A6.75 6.75 0 1 0 18.75 12 6.75 6.75 0 0 0 12 5.25zm0 11.13A4.38 4.38 0 1 1 16.38 12 4.38 4.38 0 0 1 12 16.38zm6.97-11.4a1.58 1.58 0 1 0 1.57 1.57 1.58 1.58 0 0 0-1.57-1.57z"/></svg>
+        <b>Dr. Amaey</b><span>@dramaeyparekh</span>
+      </a>
+    </div>
+  </section>
+
+  <div class="proof reveal">
+    <div class="it"><b>5,000+</b>client sessions</div>
+    <div class="it"><b>200+</b>certified practitioners</div>
+    <div class="it"><b>IPHM</b>UK accredited</div>
+    <div class="it"><b>4</b>countries</div>
+  </div>
+
+  <footer>
+    <img src="nqh-logo-dark.png" alt="NQH" class="fl">
+    <div>Neurochakra Quantum Healing™ · Miindtraa School of Healing &amp; Training, Mumbai</div>
+    <div class="dis">These resources are for education and self-understanding. NQH is an integrative wellbeing practice and is not a substitute for medical or psychological diagnosis or treatment. If you are managing a health condition, work alongside your qualified clinician.</div>
+  </footer>
+
+</div>
+
+<script>
+/* =========================================================
+   RESOURCE LIST — edit this array to add a new resource.
+   Set "live": true and give it a "url" to publish.
+   Set "live": false to show it as "Coming soon".
+   ========================================================= */
+const RESOURCES = [
+  {
+    live:true,
+    badge:"Featured",
+    accent:"#e8447f",
+    icon:"7",
+    title:"The Chakra–Nervous System Map",
+    desc:"All seven chakras mapped to their nerve plexus, the emotional pattern each governs, the science behind it, plus a 60-second breath stack you can do right now.",
+    url:"chakra-nervous-system-map.html"
+  },
+  // ---- Add future resources below. Example template: ----
+  // {
+  //   live:false,
+  //   badge:"New",
+  //   accent:"#27ae60",
+  //   icon:"✓",
+  //   title:"Resource title",
+  //   desc:"One or two sentences on what it gives them.",
+  //   url:"some-file.html"
+  // },
+  {
+    live:false,
+    badge:"Coming soon",
+    accent:"#d8a94a",
+    icon:"+",
+    title:"More on the way",
+    desc:"New maps, guided practices and self-checks are added here regularly. Bookmark this page and check back.",
+    url:""
+  }
+];
+
+const grid=document.getElementById('resGrid');
+const arrow='<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+RESOURCES.forEach(r=>{
+  const live=r.live && r.url;
+  const el=document.createElement(live?'a':'div');
+  el.className='res reveal'+(live?'':' soon');
+  el.style.setProperty('--accent', r.accent||'#d8a94a');
+  if(live){ el.href=r.url; }
+  el.innerHTML=`
+    <span class="badge ${live?'':'soon-b'}">${r.badge}</span>
+    <div class="ic">${r.icon}</div>
+    <h3>${r.title}</h3>
+    <p>${r.desc}</p>
+    ${live?`<span class="go">Open the resource ${arrow}</span>`:''}`;
+  grid.appendChild(el);
+});
+
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
