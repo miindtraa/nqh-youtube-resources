@@ -46,7 +46,7 @@ is ready.
 ## Notes
 
 - The word "lead" / "lead magnet" appears nowhere on either page, by design.
-- Links used: Tribe checkout `exly.live/cle11P`, Accelerator VSL
+- Links used: Tribe checkout `academy.miindtraa.com/services/miindtraamorningtribe`, Accelerator VSL
   `nqhhealeracceleratorpage.miindtraa.com/vsl1`, socials `@miindtraa` and
   `@dramaeyparekh`. Update these here if they ever change.
 - Pure HTML/CSS/JS. No build step, no dependencies.
